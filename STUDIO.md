@@ -9,8 +9,8 @@ Stand: Aufbau läuft. „Getestet“ steht nur dort, wo ein Test erfolgreich dur
 | YouTube Data + Analytics API (`kanal-automation/yt_daily.py`) | Skript fertig, nur lesend | `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` |
 | Web-Recherche | verfügbar (WebSearch) | – |
 | Google Trends | keine offene offizielle API, Host im Netz gesperrt | Freigabe des Hosts oder Verzicht |
-| ElevenLabs (deutsche Stimme) | **nicht verbunden** (401) | siehe SCHLUESSEL.md |
-| Runway (Video-KI) | **nicht verbunden** (401, kein Schlüssel angekommen) | siehe SCHLUESSEL.md |
+| ElevenLabs (deutsche Stimme) | **verbunden als Connector** (Free-Tarif, 10.000 Zeichen/Monat, deutsche Stimmen verfügbar) | REST-Schlüssel nicht nötig, solange der Connector genutzt wird |
+| Runway (Video-KI) | **verbunden als Connector** (Workspace „Joudi“, Free-Plan, 500 Credits): nur Bilder | Video-Generierung erst ab Plan „Standard“ (15 USD/Monat), nur mit Zustimmung |
 | Remotion/three.js-Pipeline (`remotion/`) | getestet (Tiny Heroes, 20 s) | Vorlage für 45 s |
 | Produktions-Skript (`productions/produce.py`) | Schnitt mit Platzhaltern getestet: exakt 45,000 s, 1350 Frames, 1080×1920 | Runway- und ElevenLabs-Stufen ungetestet (Schlüssel 401) |
 | n8n | nicht installiert | Siehe unten |

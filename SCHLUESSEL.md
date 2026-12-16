@@ -1,5 +1,7 @@
 # API-Schlüssel für CuriousCub8: einmal hinterlegen, immer wiederverwenden
 
+**Aktuell:** Runway und ElevenLabs sind als **Claude-Connectors** verbunden. In Sitzungen mit diesen Connectors laufen die Werkzeuge `mcp__Runway__*` und `mcp__Elevenlabs_MCP__*` ohne Schlüssel. Die REST-Schlüssel unten braucht nur `produce.py` bzw. eine geplante Aufgabe ohne Connectors.
+
 Schlüssel stehen **nie** im Repo, in SKILL.md-Dateien oder im Chat. Sie liegen ausschließlich in der Claude-Cloud-Umgebung **kids-shorts-studio**.
 
 ## Wo hinterlegen (einmalig)
