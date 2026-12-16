@@ -8,3 +8,4 @@ data/
 __pycache__/
 productions/_selftest/
 productions/*/build/
+productions/*/audio/_de_verworfen/

@@ -1,16 +1,16 @@
-# Warum hat jede Schneeflocke sechs Arme?
+# Why Do Snowflakes Have Six Arms?
 
-**Lernbotschaft:** Schneeflocken haben sechs Arme, weil sich Wasserteilchen beim Gefrieren zu Sechsecken ordnen.
+**Learning goal:** Snowflakes have six arms because water molecules line up in hexagons when they freeze.
 
-**Voice-over (81 Wörter, 45,0 s):**
+**Voiceover, English (83 words, 45.0 s):**
 
-- `00.00–03.00` (Hook) Zähl mal die Zacken dieser Schneeflocke!
-- `03.00–06.50` (Thema) Eins, zwei, drei, vier, fünf, sechs!
-- `06.50–10.00` (Thema) Fast jede Schneeflocke hat sechs Arme. Aber warum?
-- `10.00–15.00` (Erklären) Hoch oben in der Wolke wird Wasser ganz kalt.
-- `15.00–20.00` (Erklären) Winzig kleine Wasserteilchen halten sich an den Händen.
-- `20.00–25.00` (Erklären) Immer sechs zusammen bilden einen Ring, ein Sechseck!
-- `25.00–30.00` (Aha) Aus diesem winzigen Sechseck wächst die Schneeflocke.
-- `30.00–35.00` (Aha) An jeder Ecke wächst ein Arm. Darum hat sie sechs!
-- `35.00–42.00` (Merksatz) Schneeflocken haben sechs Arme, weil sich Wasser beim Gefrieren im Sechseck ordnet.
-- `42.00–45.00` (Abschluss) Findest du noch etwas mit sechs Ecken?
+- `00.00–03.00` (Hook) Count the points on this snowflake!
+- `03.00–06.50` (Thema) One, two, three, four, five, six!
+- `06.50–10.00` (Thema) Almost every snowflake has six arms. But why?
+- `10.00–15.00` (Erklären) High up in a cloud, water gets very cold.
+- `15.00–20.00` (Erklären) Tiny bits of water hold hands.
+- `20.00–25.00` (Erklären) Six of them join up to make a ring: a hexagon!
+- `25.00–30.00` (Aha) The snowflake grows from this tiny hexagon.
+- `30.00–35.00` (Aha) An arm grows at every corner. That's why it has six!
+- `35.00–42.00` (Merksatz) Snowflakes have six arms because freezing water lines up in hexagons.
+- `42.00–45.00` (Abschluss) Can you find something else with six corners?

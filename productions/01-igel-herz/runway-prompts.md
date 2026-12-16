@@ -1,4 +1,4 @@
-# Runway-Prompts: Wie schnell schlägt ein Igel-Herz im Winter?
+# Runway-Prompts: How Fast Does a Hedgehog's Heart Beat in Winter?
 
 Pipeline pro Szene: gen4_image (Startbild, bei Szenen mit der Hauptfigur mit Referenzbild `brand/hauptfigur-referenz.jpg`), dann gen4_turbo image_to_video (5 oder 10 s, 720:1280).
 

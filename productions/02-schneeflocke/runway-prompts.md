@@ -1,4 +1,4 @@
-# Runway-Prompts: Warum hat jede Schneeflocke sechs Arme?
+# Runway-Prompts: Why Do Snowflakes Have Six Arms?
 
 Pipeline pro Szene: gen4_image (Startbild, bei Szenen mit der Hauptfigur mit Referenzbild `brand/hauptfigur-referenz.jpg`), dann gen4_turbo image_to_video (5 oder 10 s, 720:1280).
 

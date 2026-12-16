@@ -1,4 +1,4 @@
-# Quellen und Faktencheck: Warum hat jede Schneeflocke sechs Arme?
+# Quellen und Faktencheck: Why Do Snowflakes Have Six Arms?
 
 | Aussage | Urteil | Quelle |
 |---|---|---|

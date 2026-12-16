@@ -1,4 +1,4 @@
-# Quellen und Faktencheck: Wie schnell schlägt ein Igel-Herz im Winter?
+# Quellen und Faktencheck: How Fast Does a Hedgehog's Heart Beat in Winter?
 
 | Aussage | Urteil | Quelle |
 |---|---|---|

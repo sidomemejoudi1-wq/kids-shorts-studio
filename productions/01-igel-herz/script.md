@@ -1,16 +1,16 @@
-# Wie schnell schlägt ein Igel-Herz im Winter?
+# How Fast Does a Hedgehog's Heart Beat in Winter?
 
-**Lernbotschaft:** Im Winterschlaf schlägt das Igel-Herz ganz langsam, und der Igel wird kalt. So spart er Kraft, bis der Frühling kommt.
+**Learning goal:** In hibernation a hedgehog's heart beats very slowly and its body gets cold, so it saves energy until spring.
 
-**Voice-over (95 Wörter, 45,0 s):**
+**Voiceover, English (97 words, 45.0 s):**
 
-- `00.00–03.00` (Hook) Wie schnell schlägt ein Igel-Herz im Winter?
-- `03.00–06.50` (Thema) Im Herbst frisst der Igel ganz viel und wird rund.
-- `06.50–10.00` (Thema) Dann baut er sich ein Nest aus Laub.
-- `10.00–15.00` (Erklären) Im Sommer klopft sein Herz superschnell: etwa zweihundert Mal in einer Minute!
-- `15.00–20.00` (Erklären) Im Winterschlaf wird es ganz langsam.
-- `20.00–25.00` (Erklären) Manchmal nur fünf Schläge in einer Minute!
-- `25.00–30.00` (Aha) Und weißt du was? Der Igel wird dabei richtig kalt,
-- `30.00–35.00` (Aha) fast so kalt wie dein Kühlschrank! So spart er Kraft bis zum Frühling.
-- `35.00–42.00` (Merksatz) Im Winterschlaf schlägt das Igel-Herz ganz langsam. So kommt der Igel durch den Winter.
-- `42.00–45.00` (Abschluss) Wie schnell schlägt dein Herz gerade?
+- `00.00–03.00` (Hook) How fast does a hedgehog's heart beat in winter?
+- `03.00–06.50` (Thema) In autumn, the hedgehog eats a lot and gets round.
+- `06.50–10.00` (Thema) Then it builds a cozy nest out of leaves.
+- `10.00–15.00` (Erklären) In summer, its heart beats super fast: about two hundred times a minute!
+- `15.00–20.00` (Erklären) But in hibernation, it gets really slow.
+- `20.00–25.00` (Erklären) Sometimes just five beats in one minute!
+- `25.00–30.00` (Aha) And guess what? The hedgehog gets really cold,
+- `30.00–35.00` (Aha) almost as cold as your fridge! That saves energy until spring.
+- `35.00–42.00` (Merksatz) In hibernation, a hedgehog's heart beats very slowly. That's how it gets through the winter.
+- `42.00–45.00` (Abschluss) How fast is your heart beating right now?
