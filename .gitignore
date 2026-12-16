@@ -9,3 +9,5 @@ __pycache__/
 productions/_selftest/
 productions/*/build/
 productions/*/audio/_de_verworfen/
+blender/renders/*
+!blender/renders/TEST_*.png
