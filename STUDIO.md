@@ -5,12 +5,12 @@ Stand: Aufbau läuft. „Getestet“ steht nur dort, wo ein Test erfolgreich dur
 | Baustein | Status | Was fehlt |
 |---|---|---|
 | 7 Claude-Skills (`.claude/skills/`) | angelegt | Sie werden in jeder Sitzung mit diesem Repo geladen |
-| Tägliche Aufgabe (Claude, 07:34 Uhr Berlin) | Testlauf ok: Ideen und Storyboard erstellt | Push schlug fehl (403), sie braucht eine Umgebung, in der das Repo eingetragen ist |
+| Tägliche Aufgabe (Claude, 07:34 Uhr Berlin) | neu eingerichtet in der Umgebung `kids-shorts-studio`, in der das Repo eingetragen ist | erster Lauf mit Push noch ungetestet |
 | YouTube Data + Analytics API (`kanal-automation/yt_daily.py`) | Skript fertig, nur lesend | `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` |
 | Web-Recherche | verfügbar (WebSearch) | – |
 | Google Trends | keine offene offizielle API, Host im Netz gesperrt | Freigabe des Hosts oder Verzicht |
-| ElevenLabs (deutsche Stimme) | Skill fertig | API-Schlüssel, Host `api.elevenlabs.io`, Freigabe der Kosten |
-| Runway (Video-KI) | Skill fertig | API-Schlüssel, Host `api.dev.runwayml.com`, Freigabe der Kosten |
+| ElevenLabs (deutsche Stimme) | Host freigegeben, Schlüssel hinterlegt, **Test: 401** | Schlüssel muss im Header `xi-api-key` ohne Präfix gesendet werden |
+| Runway (Video-KI) | Host freigegeben, **Test: 401, kein Schlüssel angekommen** | Schlüssel in den Umgebungseinstellungen prüfen |
 | Remotion/three.js-Pipeline (`remotion/`) | getestet (Tiny Heroes, 20 s) | Vorlage für 45 s |
 | n8n | nicht installiert | Siehe unten |
 
