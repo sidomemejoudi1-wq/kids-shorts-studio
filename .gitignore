@@ -1,0 +1,8 @@
+node_modules/
+remotion/out/
+tts/venv/
+tts/*.onnx
+tts/*.bin
+*.mp4
+data/
+__pycache__/

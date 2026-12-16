@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "text": "The city's bravest heroes are still toddlers!",
+  "raw_s": 2.69,
+  "kid_s": 2.38,
+  "f0_raw": 190,
+  "f0_kid": 276
+ },
+ {
+  "i": 1,
+  "text": "When the alarm rings, they never hesitate!",
+  "raw_s": 2.3,
+  "kid_s": 2.04,
+  "f0_raw": 213,
+  "f0_kid": 302
+ },
+ {
+  "i": 2,
+  "text": "Sirens roar as the little crew races downtown!",
+  "raw_s": 2.94,
+  "kid_s": 2.61,
+  "f0_raw": 198,
+  "f0_kid": 277
+ },
+ {
+  "i": 3,
+  "text": "Courage was never about being big.",
+  "raw_s": 2.03,
+  "kid_s": 1.79,
+  "f0_raw": 192,
+  "f0_kid": 276
+ },
+ {
+  "i": 4,
+  "text": "Together, they turn fear into cheers!",
+  "raw_s": 2.15,
+  "kid_s": 1.91,
+  "f0_raw": 192,
+  "f0_kid": 276
+ },
+ {
+  "i": 5,
+  "text": "Because even the smallest hands can save the day!",
+  "raw_s": 2.56,
+  "kid_s": 2.27,
+  "f0_raw": 190,
+  "f0_kid": 272
+ }
+]
