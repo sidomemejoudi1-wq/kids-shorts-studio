@@ -1,0 +1,261 @@
+{
+ "title": "Wie schnell schlägt ein Igel-Herz im Winter?",
+ "message": "Im Winterschlaf schlägt das Igel-Herz ganz langsam, und der Igel wird kalt. So spart er Kraft, bis der Frühling kommt.",
+ "mood": "warm",
+ "voiceover": "Wie schnell schlägt ein Igel-Herz im Winter? Im Herbst frisst der Igel ganz viel und wird rund. Dann baut er sich ein Nest aus Laub. Im Sommer klopft sein Herz superschnell: etwa zweihundert Mal in einer Minute! Im Winterschlaf wird es ganz langsam. Manchmal nur fünf Schläge in einer Minute! Und weißt du was? Der Igel wird dabei richtig kalt, fast so kalt wie dein Kühlschrank! So spart er Kraft bis zum Frühling. Im Winterschlaf schlägt das Igel-Herz ganz langsam. So kommt der Igel durch den Winter. Wie schnell schlägt dein Herz gerade?",
+ "wordCount": 95,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.0,
+   "section": "Hook",
+   "voiceover": "Wie schnell schlägt ein Igel-Herz im Winter?",
+   "visual": "Extreme close-up of a sleeping hedgehog curled in leaves; a glowing red heart symbol pulses very slowly through its spines.",
+   "camera": "Slow push-in to the glowing heart",
+   "sound": "soft heartbeat thump, wind chime",
+   "textOverlay": "IGEL-HERZ?",
+   "transition": "Hard cut on the beat"
+  },
+  {
+   "start": 3.0,
+   "end": 6.5,
+   "section": "Thema",
+   "voiceover": "Im Herbst frisst der Igel ganz viel und wird rund.",
+   "visual": "Autumn garden: hedgehog happily munches a beetle, its body puffs up round and plump.",
+   "camera": "Low ground-level tracking shot beside the hedgehog",
+   "sound": "crunchy leaves, happy munch",
+   "textOverlay": "Herbst: viel fressen",
+   "transition": "Leaves blow across the frame"
+  },
+  {
+   "start": 6.5,
+   "end": 10.0,
+   "section": "Thema",
+   "voiceover": "Dann baut er sich ein Nest aus Laub.",
+   "visual": "Hedgehog pushes leaves into a cozy dome nest under a hedge, first snowflakes start to fall.",
+   "camera": "Gentle crane up as snow begins",
+   "sound": "rustling leaves, soft whoosh",
+   "textOverlay": "Nest aus Laub",
+   "transition": "Snowflakes fill the screen"
+  },
+  {
+   "start": 10.0,
+   "end": 15.0,
+   "section": "Erklären",
+   "voiceover": "Im Sommer klopft sein Herz superschnell: etwa zweihundert Mal in einer Minute!",
+   "visual": "Summer meadow: the kid scientist listens with a big toy stethoscope to an awake hedgehog; a big bouncing heart graphic beats very fast above it.",
+   "camera": "Orbit around kid and hedgehog",
+   "sound": "fast drum heartbeat",
+   "textOverlay": "ca. 200 pro Minute",
+   "transition": "Season wipe from summer to winter"
+  },
+  {
+   "start": 15.0,
+   "end": 20.0,
+   "section": "Erklären",
+   "voiceover": "Im Winterschlaf wird es ganz langsam.",
+   "visual": "Same heart graphic over the sleeping hedgehog in its snowy nest now beats slowly, glow fading in and out.",
+   "camera": "Slow dolly in through the nest opening",
+   "sound": "slow deep heartbeat",
+   "textOverlay": "ganz langsam",
+   "transition": "Match cut on the heart"
+  },
+  {
+   "start": 20.0,
+   "end": 25.0,
+   "section": "Erklären",
+   "voiceover": "Manchmal nur fünf Schläge in einer Minute!",
+   "visual": "The kid scientist counts on five fingers beside the nest while five glowing heart beats appear one by one.",
+   "camera": "Medium shot, gentle rack focus from fingers to nest",
+   "sound": "five soft thumps, sparkle",
+   "textOverlay": "nur 5!",
+   "transition": "Frost spreads across frame"
+  },
+  {
+   "start": 25.0,
+   "end": 30.0,
+   "section": "Aha",
+   "voiceover": "Und weißt du was? Der Igel wird dabei richtig kalt,",
+   "visual": "Thermometer next to the sleeping hedgehog drops from 36 degrees warm red to blue; frost sparkles on spines.",
+   "camera": "Tilt down along the thermometer",
+   "sound": "descending xylophone glide",
+   "textOverlay": "36° → kalt",
+   "transition": "Cut to fridge comparison"
+  },
+  {
+   "start": 30.0,
+   "end": 35.0,
+   "section": "Aha",
+   "voiceover": "fast so kalt wie dein Kühlschrank! So spart er Kraft bis zum Frühling.",
+   "visual": "Split-screen-like composition: a friendly cartoon fridge with a snowflake icon next to the sleeping hedgehog; then a little battery icon fills slowly.",
+   "camera": "Whip pan from fridge to hedgehog",
+   "sound": "fridge hum, battery charge blip",
+   "textOverlay": "Kraft sparen",
+   "transition": "Spring light sweeps in"
+  },
+  {
+   "start": 35.0,
+   "end": 42.0,
+   "section": "Merksatz",
+   "voiceover": "Im Winterschlaf schlägt das Igel-Herz ganz langsam. So kommt der Igel durch den Winter.",
+   "visual": "Spring morning: hedgehog wakes up, stretches and yawns out of the nest, flowers pop up, the kid scientist waves.",
+   "camera": "Wide crane-down establishing the garden",
+   "sound": "birds, gentle music swell",
+   "textOverlay": "Herz ganz langsam",
+   "transition": "Soft zoom toward the kid"
+  },
+  {
+   "start": 42.0,
+   "end": 45.0,
+   "section": "Abschluss",
+   "voiceover": "Wie schnell schlägt dein Herz gerade?",
+   "visual": "The kid scientist puts a hand on own chest, smiles and looks at the camera; a small heart glows in the hand.",
+   "camera": "Close-up, slight push-in",
+   "sound": "single heartbeat, sparkle chime",
+   "textOverlay": "Und dein Herz?",
+   "transition": "End"
+  }
+ ],
+ "runway": [
+  {
+   "scene": 1,
+   "start": 0.0,
+   "end": 3.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "Extreme close-up of a sleeping hedgehog curled in leaves; a glowing red heart symbol pulses very slowly through its spines. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Slow push-in to the glowing heart. Extreme close-up of a sleeping hedgehog curled in leaves; a glowing red heart symbol pulses very slowly through its spines. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": false
+  },
+  {
+   "scene": 2,
+   "start": 3.0,
+   "end": 6.5,
+   "clipSeconds": 5,
+   "keyframePrompt": "Autumn garden: hedgehog happily munches a beetle, its body puffs up round and plump. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Low ground-level tracking shot beside the hedgehog. Autumn garden: hedgehog happily munches a beetle, its body puffs up round and plump. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": false
+  },
+  {
+   "scene": 3,
+   "start": 6.5,
+   "end": 10.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "Hedgehog pushes leaves into a cozy dome nest under a hedge, first snowflakes start to fall. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Gentle crane up as snow begins. Hedgehog pushes leaves into a cozy dome nest under a hedge, first snowflakes start to fall. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": false
+  },
+  {
+   "scene": 4,
+   "start": 10.0,
+   "end": 15.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "Summer meadow: the kid scientist (a cheerful 6-year-old kid scientist with fluffy curly brown hair, big round black glasses, big warm brown eyes, rosy cheeks and freckles, white lab coat over a grey-green collared shirt) listens with a big toy stethoscope to an awake hedgehog; a big bouncing heart graphic beats very fast above it. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Orbit around kid and hedgehog. Summer meadow: the kid scientist listens with a big toy stethoscope to an awake hedgehog; a big bouncing heart graphic beats very fast above it. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": true
+  },
+  {
+   "scene": 5,
+   "start": 15.0,
+   "end": 20.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "Same heart graphic over the sleeping hedgehog in its snowy nest now beats slowly, glow fading in and out. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Slow dolly in through the nest opening. Same heart graphic over the sleeping hedgehog in its snowy nest now beats slowly, glow fading in and out. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": false
+  },
+  {
+   "scene": 6,
+   "start": 20.0,
+   "end": 25.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "The kid scientist (a cheerful 6-year-old kid scientist with fluffy curly brown hair, big round black glasses, big warm brown eyes, rosy cheeks and freckles, white lab coat over a grey-green collared shirt) counts on five fingers beside the nest while five glowing heart beats appear one by one. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Medium shot, gentle rack focus from fingers to nest. The kid scientist counts on five fingers beside the nest while five glowing heart beats appear one by one. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": true
+  },
+  {
+   "scene": 7,
+   "start": 25.0,
+   "end": 30.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "Thermometer next to the sleeping hedgehog drops from 36 degrees warm red to blue; frost sparkles on spines. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Tilt down along the thermometer. Thermometer next to the sleeping hedgehog drops from 36 degrees warm red to blue; frost sparkles on spines. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": false
+  },
+  {
+   "scene": 8,
+   "start": 30.0,
+   "end": 35.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "Split-screen-like composition: a friendly cartoon fridge with a snowflake icon next to the sleeping hedgehog; then a little battery icon fills slowly. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Whip pan from fridge to hedgehog. Split-screen-like composition: a friendly cartoon fridge with a snowflake icon next to the sleeping hedgehog; then a little battery icon fills slowly. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": false
+  },
+  {
+   "scene": 9,
+   "start": 35.0,
+   "end": 42.0,
+   "clipSeconds": 10,
+   "keyframePrompt": "Spring morning: hedgehog wakes up, stretches and yawns out of the nest, flowers pop up, the kid scientist (a cheerful 6-year-old kid scientist with fluffy curly brown hair, big round black glasses, big warm brown eyes, rosy cheeks and freckles, white lab coat over a grey-green collared shirt) waves. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. The hedgehog: a cute round European hedgehog with soft brown spines, tiny black nose and shiny black eyes. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Wide crane-down establishing the garden. Spring morning: hedgehog wakes up, stretches and yawns out of the nest, flowers pop up, the kid scientist waves. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": true
+  },
+  {
+   "scene": 10,
+   "start": 42.0,
+   "end": 45.0,
+   "clipSeconds": 5,
+   "keyframePrompt": "The kid scientist (a cheerful 6-year-old kid scientist with fluffy curly brown hair, big round black glasses, big warm brown eyes, rosy cheeks and freckles, white lab coat over a grey-green collared shirt) puts a hand on own chest, smiles and looks at the camera; a small heart glows in the hand. Setting: cozy winter garden at dusk, warm golden lantern light against cool blue snow, falling snowflakes, leaf piles under a hedge. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary. Vertical 9:16 composition.",
+   "motionPrompt": "Close-up, slight push-in. The kid scientist puts a hand on own chest, smiles and looks at the camera; a small heart glows in the hand. Smooth natural motion, expressive faces. Pixar-style 3D cartoon animation, soft cinematic lighting, rich detailed background, smooth motion, no text, nothing scary.",
+   "useCharacterReference": true
+  }
+ ],
+ "sources": [
+  [
+   "NABU: Igel im Winterschlaf (ca. 5 Herzschläge/min im Winterschlaf)",
+   "https://www.nabu.de/tiere-und-pflanzen/saeugetiere/02722.html"
+  ],
+  [
+   "Bundestierärztekammer, DTBl 03/2024: Igel-Winterschlaf (2–12 Herzschläge/min, Körpertemperatur stark gesenkt)",
+   "https://www.bundestieraerztekammer.de/btk/dtbl/archiv/2024/artikel/DTBl_03_2024_Igel-Winterschlaf.pdf"
+  ],
+  [
+   "wissenschaft.de: Tierische Auszeit (Körpertemperatur im Winterschlaf wenige Grad)",
+   "https://www.wissenschaft.de/erde-umwelt/tierische-auszeit-2/"
+  ],
+  [
+   "wetter.com: So überwintern Igel (normal ca. 36 °C, im Winterschlaf ca. 1–8 °C)",
+   "https://www.wetter.com/news/winterschlaf-winterruhe-oder-winterstarre-so-ueberwintern-igel_aid_5ba20dfa38f7880d2111d492.html"
+  ]
+ ],
+ "factcheck": [
+  [
+   "Igel fressen sich im Herbst Fettreserven an",
+   "richtig",
+   "NABU"
+  ],
+  [
+   "Igel bauen Winternester aus Laub",
+   "richtig",
+   "NABU"
+  ],
+  [
+   "Wach etwa 200 Herzschläge pro Minute",
+   "richtig (Durchschnittswert, „etwa“)",
+   "Suchergebnisse NABU/wetter.com"
+  ],
+  [
+   "Im Winterschlaf manchmal nur fünf Schläge pro Minute",
+   "richtig, vereinfacht: Quellen nennen 2–12, NABU 5",
+   "NABU, DTBl"
+  ],
+  [
+   "Wird fast so kalt wie ein Kühlschrank",
+   "richtig, vereinfacht: Körper ca. 1–8 °C, Kühlschrank ca. 4–7 °C",
+   "wetter.com, wissenschaft.de"
+  ],
+  [
+   "So spart er Kraft (Energie) bis zum Frühling",
+   "richtig",
+   "wissenschaft.de"
+  ]
+ ]
+}

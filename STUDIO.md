@@ -12,6 +12,7 @@ Stand: Aufbau läuft. „Getestet“ steht nur dort, wo ein Test erfolgreich dur
 | ElevenLabs (deutsche Stimme) | Host freigegeben, Schlüssel hinterlegt, **Test: 401** | Schlüssel muss im Header `xi-api-key` ohne Präfix gesendet werden |
 | Runway (Video-KI) | Host freigegeben, **Test: 401, kein Schlüssel angekommen** | Schlüssel in den Umgebungseinstellungen prüfen |
 | Remotion/three.js-Pipeline (`remotion/`) | getestet (Tiny Heroes, 20 s) | Vorlage für 45 s |
+| Produktions-Skript (`productions/produce.py`) | Schnitt mit Platzhaltern getestet: exakt 45,000 s, 1350 Frames, 1080×1920 | Runway- und ElevenLabs-Stufen ungetestet (Schlüssel 401) |
 | n8n | nicht installiert | Siehe unten |
 
 ## Warum hier kein n8n

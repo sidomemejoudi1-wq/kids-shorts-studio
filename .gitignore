@@ -6,3 +6,5 @@ tts/*.bin
 *.mp4
 data/
 __pycache__/
+productions/_selftest/
+productions/*/build/
