@@ -10,6 +10,9 @@ description: Erzeugt das deutsche Voice-over für CuriousCub8-Shorts, bevorzugt 
 - Eine echte Kinderstimme nur aus der offiziellen ElevenLabs-Stimmenbibliothek mit passender Lizenz. Niemals die Stimme einer realen Person ohne deren Einwilligung klonen.
 - Die gewählte `voice_id` steht in `tts/voice.md` und bleibt über alle Videos gleich.
 
+## Schlüssel
+Führe vor jedem bezahlten Schritt `python3 productions/check_keys.py` aus. Die Schlüssel kommen aus der Umgebung „kids-shorts-studio“ (Variablen `RUNWAY_API_KEY` / `ELEVENLABS_API_KEY` oder Network secrets, geladen von `productions/keys.py`). Frage den Nutzer **nie** nach Schlüsseln und öffne keine Eingabeformulare. Bei „NICHT VERBUNDEN“ verweise auf `SCHLUESSEL.md` und brich nur den betroffenen Schritt ab.
+
 ## ElevenLabs (braucht Schlüssel und Freigabe der Kosten)
 - `POST https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128`
 - Modell: `eleven_multilingual_v2`, `language_code: "de"`

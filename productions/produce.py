@@ -9,7 +9,11 @@ Stages (each one is cached, so a rerun only does what is missing):
             exactly, music bed ducked under the voice, subtitles burned in, exact 45.000 s
 
 Costs money: voice, frames and clips. They run only with --approve, after the
-estimate printed without it. Keys are never read here: the network proxy adds them.
+estimate printed without it.
+
+Keys (never printed, never written to files): if the environment variables
+RUNWAY_API_KEY / ELEVENLABS_API_KEY are set in the cloud environment's settings,
+they are sent; otherwise the network proxy adds its saved network secrets.
 
   python3 produce.py <slug> [--stages voice,frames,clips,assemble] [--approve] [--voice-id ID]
 """
@@ -36,8 +40,11 @@ def http(method, url, body=None, headers=None, raw=False, timeout=180):
         sys.exit(f'{e.code} {method} {url.split("?")[0]}: {e.read().decode()[:500]}')
 
 
+from keys import runway_headers, elevenlabs_headers
+
+
 def rw(method, path, body=None):
-    return http(method, RUNWAY + path, body, {'X-Runway-Version': '2024-11-06'})
+    return http(method, RUNWAY + path, body, runway_headers())
 
 
 def rw_wait(task_id):
@@ -82,7 +89,7 @@ def stage_voice(sb, d, voice_id):
         mp3, js = f'{d}/audio/szene_{i:02d}.mp3', f'{d}/audio/szene_{i:02d}.json'
         if os.path.exists(mp3):
             continue
-        r = http('POST', f'{EL}/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128', {
+        r = http('POST', f'{EL}/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128', headers=elevenlabs_headers(), body={
             'text': s['voiceover'], 'model_id': 'eleven_multilingual_v2', 'language_code': 'de',
             'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.3, 'speed': 0.9},
         })

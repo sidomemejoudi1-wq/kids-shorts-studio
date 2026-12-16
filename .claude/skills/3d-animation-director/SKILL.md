@@ -18,6 +18,9 @@ description: Setzt CuriousCub8-Storyboards in Animation um, entweder als eigene 
 - Prüfe jede Szene mit `node scripts/stills.mjs <Comp> <frames> <prefix>`, schaue die Bilder an und bessere nach.
 - Grenzen: keine Lippensynchronität, kein fotorealistischer Look.
 
+## Schlüssel
+Führe vor jedem bezahlten Schritt `python3 productions/check_keys.py` aus. Die Schlüssel kommen aus der Umgebung „kids-shorts-studio“ (Variablen `RUNWAY_API_KEY` / `ELEVENLABS_API_KEY` oder Network secrets, geladen von `productions/keys.py`). Frage den Nutzer **nie** nach Schlüsseln und öffne keine Eingabeformulare. Bei „NICHT VERBUNDEN“ verweise auf `SCHLUESSEL.md` und brich nur den betroffenen Schritt ab.
+
 ## Weg B: Runway-API (kostenpflichtig, braucht Freigabe)
 - Nur wenn ein Runway-Schlüssel hinterlegt ist **und** der Nutzer die Kosten pro Video freigegeben hat.
 - Offizielle API: `https://api.dev.runwayml.com/v1/`, Header `X-Runway-Version: 2024-11-06`. Der Schlüssel wird vom Proxy eingesetzt und steht nie in Dateien.
