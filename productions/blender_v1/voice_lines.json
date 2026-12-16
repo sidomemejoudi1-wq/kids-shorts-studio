@@ -1,0 +1,56 @@
+{
+ "01_hedgehog": [
+  [
+   0,
+   7,
+   "Shhh! What happens to a little hedgehog in winter? It sleeps for months, and its body does something amazing!"
+  ],
+  [
+   7,
+   15,
+   "When it gets really cold outside, the hedgehog snuggles into its warm nest and begins to hibernate."
+  ],
+  [
+   15,
+   27,
+   "And now comes the exciting part: its little heart suddenly beats much more slowly! Its breathing and body temperature drop, too."
+  ],
+  [
+   27,
+   37,
+   "That way, its body uses much less energy. This helps it get through the cold winter."
+  ],
+  [
+   37,
+   45,
+   "When it gets warmer again in spring, the little hedgehog wakes up. Pretty clever, right?"
+  ]
+ ],
+ "02_snowflake": [
+  [
+   0,
+   7,
+   "Have you ever looked really closely at a snowflake? Do you know why it usually has six points?"
+  ],
+  [
+   7,
+   16,
+   "High up in the clouds, it's freezing cold. There, tiny bits of water vapor freeze into little ice crystals."
+  ],
+  [
+   16,
+   27,
+   "When water molecules freeze, they line up in a very special way. That's what gives the snowflake its six-sided shape."
+  ],
+  [
+   27,
+   37,
+   "As the snowflake floats through the cloud, it keeps growing. Temperature and moisture help change its shape."
+  ],
+  [
+   37,
+   45,
+   "And when it falls to the ground, a tiny work of ice art lands right next to us. Nature is truly amazing!"
+  ]
+ ]
+}
